@@ -1,8 +1,8 @@
 {
- "version": "1.1.1",
- "notes": "Your friend is now inside Windows' Send to. Tray menu fixed.",
- "url": "https://raw.githubusercontent.com/Nwazit/private-share/v1.1.1/Private-Share-Setup.exe",
- "sha256": "70e68f76d132e7f82c215f17ad9037f41fc2b16f5abdcb39ae39b56e9ce1d4ce",
+ "version": "1.2.0",
+ "notes": "New code button, new black icon.",
+ "url": "https://raw.githubusercontent.com/Nwazit/private-share/v1.2.0/Private-Share-Setup.exe",
+ "sha256": "aa9432f16f4aa14cd8465f96c3e8b08cf2cb8e927be41d1ce1c6676a5b8c32af",
  "size": 14894592,
- "signature": "WfrIoYAPtyuu6pqo+vQQp6x9eEkl6L8nPftXbDI7VzmBt26sXVgiVsAid5cSBTpPVZWp4Ba+9PjwMEV3x5dHabsLojgYIU4MQ8ql/krR6a6QuYRaxwFHDpq/+ElNWYjuT7HwjkKk+eVpaJOwupRhYDd7avM1CFAmLbX3b2aYUegQyTr8g073gB8z+EzNlusfDouGCBrLwPBH0dTw4pJmvlPygSRhNTGgXiFu7wn2j4QKj7tk3jLfWLCO26OdSnkttRATOQMBgnI3gq2Rh0G7y4c8gCm3NyySDLljAGb1EkirC0SneuzmD+xmKPfNkc1JkbVxXgRmgxYiUcA8wtAme2sA9y7pLYEHkYhTM1tDhrDBANaq8BSXvBMkebXFm+5YQHYPPVrjIQu1XyqdILXWdbLzYleg9kMFacSiMkh/cktIY7wTG8GNxRvvS0fgSLYRlC2vxwgty0hOdR/tghfomd+pDxhZfnorCTtUEK1AhgkfcKiZUaFrb8vdtcVdJhOw"
+ "signature": "hi0s6kAXnPBlz4WkC505vJtVbmQF4IFXJFnFfpeN/7xcAQL3cJh2KN8JSD3sSghJ0iE2Q2VTOPSxrpaYRElGAHNQzV30SqPYw8qFZwe2p7i4ZQNMzaVmEm2p+LUYielnXShHbw8NGYmn1+UbmErQllk/bOQJQ6DNOl7GCPmDGj+Mq7aAwTptOeytu9anhKrCLclqFlw3rWOYariMi1dZ6fg1i5nQ3OYQYtn6TuFhG4gJ183392TZhAgPoySsIppxDgdHYJ/Z081ClPFveTdQnhUBh2+ZKaTADCopTqeK6HYt3JHm7+ypH8AW79oS+vasrbXzzrpbeUlmwxt8jgqxqMGMisprBHzDqZtyBLjJ4XPxMYBBGUCX5XstaPtkBbUzn3JHahMdqDVwz0M5n1IBHvxpjgm86gz618a7A1PJJA57cgyAslp7E1RdoUsFzy3YkRB+pJcUdLgS07Jo/Asv85W4jC+yq6kiNLhmujCKRuDO3TwF5kbSXgHeJU3EUxB2"
 }
