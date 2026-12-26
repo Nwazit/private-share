@@ -1,8 +1,8 @@
 {
- "version": "1.2.0",
- "notes": "New code button, new black icon.",
- "url": "https://raw.githubusercontent.com/Nwazit/private-share/v1.2.0/Private-Share-Setup.exe",
- "sha256": "aa9432f16f4aa14cd8465f96c3e8b08cf2cb8e927be41d1ce1c6676a5b8c32af",
- "size": 14894592,
- "signature": "hi0s6kAXnPBlz4WkC505vJtVbmQF4IFXJFnFfpeN/7xcAQL3cJh2KN8JSD3sSghJ0iE2Q2VTOPSxrpaYRElGAHNQzV30SqPYw8qFZwe2p7i4ZQNMzaVmEm2p+LUYielnXShHbw8NGYmn1+UbmErQllk/bOQJQ6DNOl7GCPmDGj+Mq7aAwTptOeytu9anhKrCLclqFlw3rWOYariMi1dZ6fg1i5nQ3OYQYtn6TuFhG4gJ183392TZhAgPoySsIppxDgdHYJ/Z081ClPFveTdQnhUBh2+ZKaTADCopTqeK6HYt3JHm7+ypH8AW79oS+vasrbXzzrpbeUlmwxt8jgqxqMGMisprBHzDqZtyBLjJ4XPxMYBBGUCX5XstaPtkBbUzn3JHahMdqDVwz0M5n1IBHvxpjgm86gz618a7A1PJJA57cgyAslp7E1RdoUsFzy3YkRB+pJcUdLgS07Jo/Asv85W4jC+yq6kiNLhmujCKRuDO3TwF5kbSXgHeJU3EUxB2"
+ "version": "1.3.0",
+ "notes": "You accept before anything downloads. The percentage is live for the sender too.",
+ "url": "https://raw.githubusercontent.com/Nwazit/private-share/v1.3.0/Private-Share-Setup.exe",
+ "sha256": "bf5f610606ffc1684fb95eb47da10a69417b5403f07ea6d5ebf0bf00fbf9de07",
+ "size": 14895104,
+ "signature": "SJVCHx+s8MbSQiog77gSuDElNMGuYTcps4m4u7rZnCCsNnWW8wcV/x6MKQnA3TV/T0CbmR3kATVzZ+T03X7aI/aE7evmeCU27fvh3ztTbbxMV4KbGjMbG5sM7VsKKMpQpEhNWMUckDTqO2jjDNuYvg3dprTfwAF2bx1h0YCzJZ/lGyIKNR9aZjGfdA7+G9tvAmu89WXa3SOYWNEM8+unVVK3JbiQgoqdIcmZPRRnmI62MhKxfsHM1M6C4QXg1Fdbo81DoxiU+px3lgRMVGAti2f+sV3/oOReoZ/kxbZi4IVfgDvxDgshLlrXQ7+jR3rsSMIUI6PDn9NKCD5TtU6fiOsZ81uI31TcHGsU7rJonLONSfz+qIoU7TcHIXNUUEQ10mJFykKyRGnFIMjzQqf57OkGa8SCDg0pkPMoQNhPvSl7/S95rwJXjDShPbRQVgg4BKJiIyRjBOIZreMVEv7Ovcwlvogl03G8G/wSEuo23WKl6tuL8ptqv+6Eg+XMZO0o"
 }
