@@ -12,7 +12,7 @@ Send anything to a friend's PC. Encrypted from PC to PC, no cloud in between, an
 
 ## How to share
 
-- **Send:** right click a file or folder in Windows and choose **Send to (your friend)**. On Windows 11 it is under "Show more options". Or drop it on the window. It arrives once: if one of you deletes it, the other keeps it.
+- **Send:** right click a file or folder in Windows, then **Send to**, then your friend's name. On Windows 11 press "Show more options" first. Or drop it on the window. It arrives once: if one of you deletes it, the other keeps it.
 - **Share a folder:** any folder on the PC, new files go over by themselves. Deletes stay on one side.
 - **100% sync:** a switch for each folder. Then a delete on one PC also deletes on the other.
 

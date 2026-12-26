@@ -1,8 +1,8 @@
 {
- "version": "1.1.0",
- "notes": "Send anything with a right click. Deletes stay on one side.",
- "url": "https://raw.githubusercontent.com/Nwazit/private-share/v1.1.0/Private-Share-Setup.exe",
- "sha256": "f5f420bdd01d183cfb6312bece67055054447e2e9ab7afefad3917ecc7c8a486",
- "size": 14893056,
- "signature": "UsAyMcKE+4CmYq/lEwTRnu0aqvndsHtnFIqPYMlbvrywQ0uiG0s3MnCbW1MyTg5XoXyI47FYkGk4JnK31uoovlwH173d6VF1GW3VKXXOAUh3zHBfBhxCcD0HhSBN0jCp2rzBpysfOf9gr2B0AfK8itnxC8SKXmmtJkHEi6ZAjSq46rCXTm8Wv8AtbISQX6UpkH4vnm8vAyChqMX3KT7/WfLZuUggrxQPRMjnm7AJ3YdpJiW0AUs+wvd+1wuuGWZSqxa/NUv8vK134KrXXvDKVhY3fAyGcZSf/PKb3qBWxdcwyQOQEoTE7X5wH2dyrn//RD6554ltJZqi3H42eGP6TGfRTe8jQSWHT9bG8jSzD5NyjLLLK22jVAOwxLV1uU+zVU8TqNLcEOHVCKYpDPgdo6UOzLkkzTq/CKGzl01/rbjq3VoJVWX2Nq7T3gW7/3/JwtcLGyXq70zVUp7/9DD8uUX2uvFTUoIzcdS6kA+MeEO54jxYLnmSleMnBmbSSGsv"
+ "version": "1.1.1",
+ "notes": "Your friend is now inside Windows' Send to. Tray menu fixed.",
+ "url": "https://raw.githubusercontent.com/Nwazit/private-share/v1.1.1/Private-Share-Setup.exe",
+ "sha256": "70e68f76d132e7f82c215f17ad9037f41fc2b16f5abdcb39ae39b56e9ce1d4ce",
+ "size": 14894592,
+ "signature": "WfrIoYAPtyuu6pqo+vQQp6x9eEkl6L8nPftXbDI7VzmBt26sXVgiVsAid5cSBTpPVZWp4Ba+9PjwMEV3x5dHabsLojgYIU4MQ8ql/krR6a6QuYRaxwFHDpq/+ElNWYjuT7HwjkKk+eVpaJOwupRhYDd7avM1CFAmLbX3b2aYUegQyTr8g073gB8z+EzNlusfDouGCBrLwPBH0dTw4pJmvlPygSRhNTGgXiFu7wn2j4QKj7tk3jLfWLCO26OdSnkttRATOQMBgnI3gq2Rh0G7y4c8gCm3NyySDLljAGb1EkirC0SneuzmD+xmKPfNkc1JkbVxXgRmgxYiUcA8wtAme2sA9y7pLYEHkYhTM1tDhrDBANaq8BSXvBMkebXFm+5YQHYPPVrjIQu1XyqdILXWdbLzYleg9kMFacSiMkh/cktIY7wTG8GNxRvvS0fgSLYRlC2vxwgty0hOdR/tghfomd+pDxhZfnorCTtUEK1AhgkfcKiZUaFrb8vdtcVdJhOw"
 }
