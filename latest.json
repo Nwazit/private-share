@@ -1,8 +1,8 @@
 {
- "version": "1.4.1",
- "notes": "New name: the app is now called Pryvieato. Your friends, folders and settings stay.",
- "url": "https://raw.githubusercontent.com/Nwazit/private-share/v1.4.1/Private-Share-Setup.exe",
- "sha256": "44950f534b5c94d9d944aabc891084b8c7d71f149924301e32d48552edf03a88",
+ "version": "1.4.2",
+ "notes": "The taskbar shows the black square again instead of a blank page.",
+ "url": "https://raw.githubusercontent.com/Nwazit/private-share/v1.4.2/Private-Share-Setup.exe",
+ "sha256": "9e6adff4108e58190ddaabb62a5eefb04138e879781e58e4377f74f4e01bc8b0",
  "size": 14982144,
- "signature": "AfCj1aSgvlFQ4w0C+HrrDoZ6z3m6cOR7JXphxS5NlZOAioewHsPm8NVzDuuL05Rrq2OITBdCwtT2/un36dhlV/zNUKpo+7V3/tAmJ17Dje7NeFqGQyZhTYZAwjG8Imn4JkaBBw7xlSd0TSKBAXkKLq0QwKql3dujkAsCWaVngu9UxGq2WL028t3J8GbqSWMT6efMjssHpAIsk6ELPwxGT+nqQ94oTpYJc26DxDG4qFvI+uYRnxlN5cwMrVsJzQZCVz7lw3q4TaaKTozcxPgSA0G4t7+7sePdLVd9+y1WwBAgo4WANQEtbOiMa2T58zq6rCClBshyJF7w2HJEEp10IgS2x+OxUAqGoIsKufw13FuGr/4UWu9wG5LkiDNZz9Pb2LlQuwLXL4RIcwGLMpRKcVs9TBg7irN1kCoeAuPIviYaz6OEUOwzUrqAvDCO5IJQnO8YyF6Z6ubfmCac5zkv01DAAZc6ZoLgXgXBnD+odc+y1OHw7J3KS86FDeb4ZFCG"
+ "signature": "Fbull0Qj4joErlvQjSP4VBLHyL/Z8YxoWm8Bbd0dnmzc4Oc3i0jd7M230NxNoECDqxlJXPoVlT2ljxuVoHAFIgi3+eFDBbvI6frR7s19JeQem0kxm1t+bi7OKkkXPLxfjadx90n2rtaabXcXagKSY7aLGAmJREbfEwXQ1MSq97PWocPaDBeCoZbwGQWvhe9wnm+AOvyifqEgp/lMUywoDIK1dU7zAq/9mftygfkr6kwax64XfwWAzqtf3D5ImOCMi2zWEIBW56zEEo2dGBilrpWo74N8Qdrxxgsh8/QNeVY6DLGDJlA4ZM8cfx/8JACq7Zwygogf8HyJSiPojRQ0ZNzX+8o5PthG50smj5vpWRu9RgobcMf8/iWNexGm/XU0x3cgy2hLH1UlHrbyXPYQt+wo7x2ZqgHmahR+fG61OZ47WBm5Hkgaqx9L+4ryPm47DeePJjjGFBbQjLiB0wO17XmICv2CqwLfnRM4KhSjMxOSC+aI8Pq+xB096uR6z0VB"
 }
