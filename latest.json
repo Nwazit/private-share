@@ -1,8 +1,8 @@
 {
- "version": "1.4.0",
- "notes": "Your friend is on the first page of the right click menu.",
- "url": "https://raw.githubusercontent.com/Nwazit/private-share/v1.4.0/Private-Share-Setup.exe",
- "sha256": "f286a7015a7a32720ad036f73fcfa093cf913c2fc86b4f561724f0a586c0dacf",
- "size": 14981632,
- "signature": "IahNkzCqr7stWdXc4oIIyRdDpY3N7BAZ+lYWPtYnZrDmW7635rf1OaMAOwVebVVu3XygfYNjMWj9M/AE96+V03HHacrCZcQDaP6FmJtW+i8sMpO2n09pEUqBLS4Jclg2rgL3UD6E6FzAzDpGVZe7o2NoK1e50opLZIBAD6ztlxQFklPYArF0qQFQFGTm/HHWnzFTylNSe9MBuO8tbZiY+ps4SXem3FQHcV5+UBzDkoJY9Fii0z38IG9m94cdod4qSpSiMyPSQmcuoZsMVRJLJeQXMcA9ehAeZJnXrTEYSCcrbAWeHxMQtUU2sJg10tklDBtv8dTo5R+OpE3GOVm8BvVQ880i8LNCvv6tWBEM1doihfmZ4bgbrB9SqoYmjyi536b6UicVdNjAsjY68L3dvDVWyYkzFC79R0evzGjuvagm7u7xDAJAloQTVj6aSjF6ihZlqGWCdjoYpK1tyzmt9qvfxoaxao0y7dXkPp1pvgE+nNscPIucqTMdAl2Wc+T3"
+ "version": "1.4.1",
+ "notes": "New name: the app is now called Pryvieato. Your friends, folders and settings stay.",
+ "url": "https://raw.githubusercontent.com/Nwazit/private-share/v1.4.1/Private-Share-Setup.exe",
+ "sha256": "44950f534b5c94d9d944aabc891084b8c7d71f149924301e32d48552edf03a88",
+ "size": 14982144,
+ "signature": "AfCj1aSgvlFQ4w0C+HrrDoZ6z3m6cOR7JXphxS5NlZOAioewHsPm8NVzDuuL05Rrq2OITBdCwtT2/un36dhlV/zNUKpo+7V3/tAmJ17Dje7NeFqGQyZhTYZAwjG8Imn4JkaBBw7xlSd0TSKBAXkKLq0QwKql3dujkAsCWaVngu9UxGq2WL028t3J8GbqSWMT6efMjssHpAIsk6ELPwxGT+nqQ94oTpYJc26DxDG4qFvI+uYRnxlN5cwMrVsJzQZCVz7lw3q4TaaKTozcxPgSA0G4t7+7sePdLVd9+y1WwBAgo4WANQEtbOiMa2T58zq6rCClBshyJF7w2HJEEp10IgS2x+OxUAqGoIsKufw13FuGr/4UWu9wG5LkiDNZz9Pb2LlQuwLXL4RIcwGLMpRKcVs9TBg7irN1kCoeAuPIviYaz6OEUOwzUrqAvDCO5IJQnO8YyF6Z6ubfmCac5zkv01DAAZc6ZoLgXgXBnD+odc+y1OHw7J3KS86FDeb4ZFCG"
 }
