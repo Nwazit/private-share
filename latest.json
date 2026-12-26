@@ -1,8 +1,8 @@
 {
- "version": "1.0.0",
- "notes": "First version",
- "url": "https://raw.githubusercontent.com/Nwazit/private-share/v1.0.0/Private-Share-Setup.exe",
- "sha256": "db7a1dd2b63a1176bfa15f0f1a4a3110d3947a93aed142e165ccbc33d2c7dcdd",
- "size": 14877184,
- "signature": "mvdbPcREYOY8Ruc4Q3auQOLzRWDsj07jtCq65jIeHzepByZWr8rXYXWYcSynvrO/BNtH4nJXmnWQEhQd/Y6/JWrwRcSxqEu8wDiRDUh3bJGB/KQtND7pbCGsBKsHY1x3HKheYt0BgpibwuguQ92oNb4Adv3N9nBYFPb9ju/tzJVGJrd81CnqzTyhT+0ow8VtR+sKMU1Wyww1+VACaefMQ4EkJFBLFqved1KGT5nPr6HRc3ftkqUg2uMhiY7p1sJ2IwwAzLVtWgzAhV8qvuPAI0WLmbs7I7mVyqs6Iwhxdk9UA0rMxROrSDdGHUr4H4MlfUGkw0UIDbV/Mm06vo3iAXMxkgS2hvIGWd2gHdwp/ZlLegPBWvyGyVDb6FH7MxadK/cDtgUMqgskB89EMNvAOIWftnY2u/Ucqaqq20ItSN6WDbMZPv8cw5uPtlfn2mMUODH9aAbo0VoPknUyp3Zq+Mi6HGAY4fIZjgjgVkkXt3WpbJgpm6yHjESkU+RTpsQk"
+ "version": "1.1.0",
+ "notes": "Send anything with a right click. Deletes stay on one side.",
+ "url": "https://raw.githubusercontent.com/Nwazit/private-share/v1.1.0/Private-Share-Setup.exe",
+ "sha256": "f5f420bdd01d183cfb6312bece67055054447e2e9ab7afefad3917ecc7c8a486",
+ "size": 14893056,
+ "signature": "UsAyMcKE+4CmYq/lEwTRnu0aqvndsHtnFIqPYMlbvrywQ0uiG0s3MnCbW1MyTg5XoXyI47FYkGk4JnK31uoovlwH173d6VF1GW3VKXXOAUh3zHBfBhxCcD0HhSBN0jCp2rzBpysfOf9gr2B0AfK8itnxC8SKXmmtJkHEi6ZAjSq46rCXTm8Wv8AtbISQX6UpkH4vnm8vAyChqMX3KT7/WfLZuUggrxQPRMjnm7AJ3YdpJiW0AUs+wvd+1wuuGWZSqxa/NUv8vK134KrXXvDKVhY3fAyGcZSf/PKb3qBWxdcwyQOQEoTE7X5wH2dyrn//RD6554ltJZqi3H42eGP6TGfRTe8jQSWHT9bG8jSzD5NyjLLLK22jVAOwxLV1uU+zVU8TqNLcEOHVCKYpDPgdo6UOzLkkzTq/CKGzl01/rbjq3VoJVWX2Nq7T3gW7/3/JwtcLGyXq70zVUp7/9DD8uUX2uvFTUoIzcdS6kA+MeEO54jxYLnmSleMnBmbSSGsv"
 }

@@ -1,6 +1,6 @@
 # Private Share
 
-One folder, two PCs. What one puts in, the other gets. Encrypted from PC to PC, no cloud in between, and it always goes on where it stopped.
+Send anything to a friend's PC. Encrypted from PC to PC, no cloud in between, and it always goes on where it stopped.
 
 ![Private Share](hands.png)
 
@@ -9,6 +9,12 @@ One folder, two PCs. What one puts in, the other gets. Encrypted from PC to PC, 
 1. Open the file and press **Install**. Windows may say "unknown publisher": More info, Run anyway.
 2. Choose your name and the folder.
 3. One of you sends the code, the other pastes it, then **Accept**.
+
+## How to share
+
+- **Send:** right click a file or folder in Windows and choose **Send to (your friend)**. On Windows 11 it is under "Show more options". Or drop it on the window. It arrives once: if one of you deletes it, the other keeps it.
+- **Share a folder:** any folder on the PC, new files go over by themselves. Deletes stay on one side.
+- **100% sync:** a switch for each folder. Then a delete on one PC also deletes on the other.
 
 New versions install themselves. Deleted or replaced files stay 30 days in the bin.
 
