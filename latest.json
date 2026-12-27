@@ -1,8 +1,8 @@
 {
- "version": "1.4.2",
- "notes": "The taskbar shows the black square again instead of a blank page.",
- "url": "https://raw.githubusercontent.com/Nwazit/private-share/v1.4.2/Private-Share-Setup.exe",
- "sha256": "9e6adff4108e58190ddaabb62a5eefb04138e879781e58e4377f74f4e01bc8b0",
+ "version": "1.4.3",
+ "notes": "Faster over long distances: eight connections side by side. The percentage of a big folder is right from the start.",
+ "url": "https://raw.githubusercontent.com/Nwazit/private-share/v1.4.3/Private-Share-Setup.exe",
+ "sha256": "b2a7556f969e905a793ca85918a20a108ac99a1cd0716570a72ee70a9c97c01b",
  "size": 14982144,
- "signature": "Fbull0Qj4joErlvQjSP4VBLHyL/Z8YxoWm8Bbd0dnmzc4Oc3i0jd7M230NxNoECDqxlJXPoVlT2ljxuVoHAFIgi3+eFDBbvI6frR7s19JeQem0kxm1t+bi7OKkkXPLxfjadx90n2rtaabXcXagKSY7aLGAmJREbfEwXQ1MSq97PWocPaDBeCoZbwGQWvhe9wnm+AOvyifqEgp/lMUywoDIK1dU7zAq/9mftygfkr6kwax64XfwWAzqtf3D5ImOCMi2zWEIBW56zEEo2dGBilrpWo74N8Qdrxxgsh8/QNeVY6DLGDJlA4ZM8cfx/8JACq7Zwygogf8HyJSiPojRQ0ZNzX+8o5PthG50smj5vpWRu9RgobcMf8/iWNexGm/XU0x3cgy2hLH1UlHrbyXPYQt+wo7x2ZqgHmahR+fG61OZ47WBm5Hkgaqx9L+4ryPm47DeePJjjGFBbQjLiB0wO17XmICv2CqwLfnRM4KhSjMxOSC+aI8Pq+xB096uR6z0VB"
+ "signature": "OED7ggsN01Pm412JIOEdYm5fqgkCn2H9eYWeWW2DSmfI0C9Eom1vFX07jdeQhJTeSRnY4Gd0xqGS1Fyag6XmJe3yYNpSz/O2sWjUfNiSEo3vbSLvfSIAow2V9QTy+ClEeLCB4H/hAAilhFJw728riqfq0foiM9tE53uJjxYO5+twpOoQvdxOnvpsH1qYO4LgBU+hm15TgkmnpFmOhs65pYMdUTUXVaZKbqZrB6iVjQvdscKri4ShMizDi+E1DrSF14cT0bRg5UE0yJTkHHHsdzpqFkjfi69P4VXxMEfslviSsCvrMXcnP+PXSBlXo4E7MPn2svXUox7NjAVb30cokxq2eS/RzYOz7ncHnaWf2rWRnyHeKjcpIZrmcQKJYZgSoANs/RbmqmdW9Df8AvdUJgPLuFwUTSgJcMO/U/zF7h5nFRYWc+vgAzOH/9rvlSARwXdkiNgUIj56a3GugtLsRE9bx/AIdfGui+MvTZC7JNRTBe7Zs3BGthal3q3709vu"
 }
